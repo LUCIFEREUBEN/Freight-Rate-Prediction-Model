@@ -1,0 +1,12 @@
+{
+  "training_rows": 48000,
+  "validation_rows": 12000,
+  "full_feature_count": 32,
+  "scenario_feature_count": 19,
+  "full_iterations": 500,
+  "scenario_iterations": 400,
+  "full_log_target": true,
+  "prediction_min": 202.63,
+  "prediction_max": 6738.16,
+  "prediction_mean": 2335.367208333333
+}

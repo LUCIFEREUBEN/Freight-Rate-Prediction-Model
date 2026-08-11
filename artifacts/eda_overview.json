@@ -1,0 +1,23 @@
+{
+  "development_rows": 48000,
+  "final_validation_rows": 12000,
+  "development_start": "2025-01-01",
+  "development_end": "2025-10-31",
+  "final_validation_start": "2025-11-01",
+  "final_validation_end": "2025-12-31",
+  "target_mean": 2373.9806822916667,
+  "target_median": 2030.76,
+  "target_min": 57.22,
+  "target_max": 25533.0,
+  "unseen_validation_cities": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "unseen_validation_city_count": 8
+}

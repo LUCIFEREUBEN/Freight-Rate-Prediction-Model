@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+models/*.joblib
+.matplotlib/
+tmp/
+reports/rendered/
+reports/qa/
+/train-test.csv
+/validation.csv
+/validation-predictions-template.csv
+/december-chart-inputs.csv
+/freight-rate-ml-assessment.pdf
+/codex-clipboard-*.png
